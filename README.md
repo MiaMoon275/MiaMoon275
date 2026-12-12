@@ -26,6 +26,10 @@ A standalone C# application that connected member photos to records, supported c
 
 ## Public Repositories
 
+### [Stellar Experiment](https://github.com/MiaMoon275/stellar-agentic-experiment)
+
+A playable-in-progress 3D space-flight prototype built with Python and Panda3D. It features a modular player ship, arcade flight, Highway traversal, object targeting, weapons, and a standalone Map Editor. The project explores human-led, AI-assisted development, supported by documented architecture and automated tests.
+
 ### [Developer Portfolio](https://github.com/MiaMoon275/portfolio-website)
 
 My responsive portfolio, built with HTML, CSS, SCSS, and Bootstrap. It includes more case studies on custom software, automation, and interface design. You can visit my portfolio at [mia-sophie.dev](https://mia-sophie.dev)
